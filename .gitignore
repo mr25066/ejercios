@@ -1,0 +1,13 @@
+# archivos compilados
+*.o
+*.out
+*.exe
+
+# carpeta build
+build/
+
+# vscode
+.vscode/
+
+# archivos temporales
+*.log

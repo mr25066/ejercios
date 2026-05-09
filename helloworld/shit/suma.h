@@ -1,0 +1,1 @@
+bool esprimo(int num);
